@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soporte Técnico - Oriana Rodríguez</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/tabla.css">
+</head>
+
+<body>
+
+    <!-- ===== HEADER SUAVE (mismo estilo) ===== -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">Oriana <span>Rodríguez</span></a>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html#inicio">Inicio</a></li>
+                <li><a href="index.html#biografia">Mi historia</a></li>
+                <li><a href="index.html#habilidades">Cualidades</a></li>
+                <li><a href="index.html#experiencia">Trayectoria</a></li>
+                <li><a href="index.html#contacto">Contacto</a></li>
+                <li><a href="soporte.html" style="color: var(--principal);">Soporte ✨</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- ===== TABLA DE SOPORTE ===== -->
+    <section id="soporte" style="padding-top: 2rem;">
+        <div class="container">
+            <h2 class="section-title">Niveles de Soporte</h2>
+            <p style="text-align: center; margin-bottom: 2rem; color: #7a6a6a; font-style: italic;">
+                <i class="fas fa-star" style="color: #b76e79;"></i>
+                Ayuda para todos, desde lo más sencillo hasta lo más especializado
+            </p>
+
+            <div class="table-responsive">
+                <table class="soporte-table">
+                    <thead>
+                        <tr>
+                            <th>Nivel</th>
+                            <th>Rol Principal</th>
+                            <th>Problemas comunes</th>
+                            <th>¿Qué revisamos?</th>
+                            <th>¿Cómo lo solucionamos?</th>
+                            <th>Herramientas</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="nivel-badge">Nivel 1</span></td>
+                            <td><strong>Atención al usuario</strong></td>
+                            <td>
+                                <ul class="lista-incidencias">
+                                    <li>"No me acuerdo de mi contraseña"</li>
+                                    <li>"El mouse no funciona"</li>
+                                    <li>"La pantalla está negra"</li>
+                                    <li>"No puedo imprimir"</li>
+                                    <li>"El internet está lento"</li>
+                                </ul>
+                            </td>
+                            <td>Revisamos que todo esté enchufado, verificamos que el usuario sea quien dice ser,
+                                probamos reiniciar el equipo.</td>
+                            <td>Reiniciamos la computadora, cambiamos la contraseña, revisamos cables y conexiones.</td>
+                            <td>
+                                <span class="herramienta">📞 Teléfono</span>
+                                <span class="herramienta">💬 Chat</span>
+                                <span class="herramienta">📧 Correo</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><span class="nivel-badge">Nivel 2</span></td>
+                            <td><strong>Soporte técnico</strong></td>
+                            <td>
+                                <ul class="lista-incidencias">
+                                    <li>"No puedo conectarme al WiFi"</li>
+                                    <li>"El programa se cierra solo"</li>
+                                    <li>"No abre archivos de Word"</li>
+                                    <li>"La impresora no imprime a color"</li>
+                                    <li>"Olvidé mi pin de celular"</li>
+                                </ul>
+                            </td>
+                            <td>Revisamos configuración de red, probamos el programa en otra computadora, verificamos
+                                actualizaciones.</td>
+                            <td>Reinstalamos controladores, configuramos la red, actualizamos programas.</td>
+                            <td>
+                                <span class="herramienta">🖥️ Escritorio remoto</span>
+                                <span class="herramienta">⚙️ Configuración</span>
+                                <span class="herramienta">🔄 Actualizaciones</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><span class="nivel-badge">Nivel 3</span></td>
+                            <td><strong>Especialistas</strong></td>
+                            <td>
+                                <ul class="lista-incidencias">
+                                    <li>"La página web no carga bien"</li>
+                                    <li>"Virus en la computadora"</li>
+                                    <li>"Los archivos no se guardan"</li>
+                                    <li>"La base de datos está lenta"</li>
+                                    <li>"El sistema no reconoce mi usuario"</li>
+                                </ul>
+                            </td>
+                            <td>Buscamos virus, revisamos el código de la página, analizamos los registros del sistema.
+                            </td>
+                            <td>Limpiamos virus, restauramos archivos, optimizamos la base de datos, reparamos el
+                                sistema.</td>
+                            <td>
+                                <span class="herramienta">🔧 Antivirus</span>
+                                <span class="herramienta">💾 Respaldos</span>
+                                <span class="herramienta">🔍 Analizadores</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><span class="nivel-badge">Nivel 4</span></td>
+                            <td><strong>Proveedores / Fabricantes</strong></td>
+                            <td>
+                                <ul class="lista-incidencias">
+                                    <li>"El disco duro está dañado"</li>
+                                    <li>"La licencia del programa ya no sirve"</li>
+                                    <li>"El servidor no enciende"</li>
+                                    <li>"El switch de red parpadea en rojo"</li>
+                                    <li>"La impresora grande no jala el papel"</li>
+                                </ul>
+                            </td>
+                            <td>Contactamos al fabricante, revisamos garantías, probamos con herramientas especiales.
+                            </td>
+                            <td>Cambiamos piezas dañadas, renovamos licencias, solicitamos soporte al fabricante.</td>
+                            <td>
+                                <span class="herramienta">📋 Garantías</span>
+                                <span class="herramienta">📞 Soporte fabricante</span>
+                                <span class="herramienta">🔧 Herramientas especiales</span>
+                            </td>
+                        </tr>
+                        <tr class="nivel-5">
+                            <td><span class="nivel-badge" style="background-color: #b76e79; color: white;">Nivel
+                                    5</span></td>
+                            <td><strong>Mejora continua</strong></td>
+                            <td>
+                                <ul class="lista-incidencias">
+                                    <li>"¿Cómo podemos evitar que esto vuelva a pasar?"</li>
+                                    <li>"Necesitamos manuales para los usuarios"</li>
+                                    <li>"Queremos aprender a usar mejor el sistema"</li>
+                                    <li>"Hay que organizar mejor las contraseñas"</li>
+                                    <li>"Queremos que sea más fácil para todos"</li>
+                                </ul>
+                            </td>
+                            <td>Revisamos los problemas más frecuentes, preguntamos a los usuarios qué les cuesta
+                                trabajo.</td>
+                            <td>Hacemos manuales con dibujos, damos charlas sencillas, creamos guías paso a paso,
+                                mejoramos los procesos.</td>
+                            <td>
+                                <span class="herramienta">📝 Manuales</span>
+                                <span class="herramienta">🎓 Capacitaciones</span>
+                                <span class="herramienta">📊 Encuestas</span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div
+                style="text-align: center; margin-top: 2.5rem; background-color: #fff3f3; padding: 1.5rem; border-radius: 50px; max-width: 700px; margin-left: auto; margin-right: auto;">
+                <i class="fas fa-heart" style="color: #b76e79;"></i>
+                <p style="margin: 0.5rem 0; color: #5d4954; font-size: 1.1rem;">
+                    <strong>¿Tienes un problema?</strong> No te preocupes, siempre hay un nivel de soporte listo para
+                    ayudarte.
+                </p>
+                <p style="margin: 0; font-style: italic; color: #7a6a6a;">Cada problema tiene su solución, solo hay que
+                    encontrar el nivel adecuado</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER SUAVE ===== -->
+    <footer>
+        <div class="container">
+            <p style="font-size: 1.2rem; margin-bottom: 0.5rem;">Oriana Rodríguez · Soporte Técnico</p>
+            <p><i class="fas fa-heart" style="color: #b76e79;"></i> Ayudar a los demás también es una forma de querer <i
+                    class="fas fa-heart" style="color: #b76e79;"></i></p>
+            <p style="margin-top: 1.5rem; opacity: 0.7;">© 2026 - Con cariño para todos los que necesitan una mano</p>
+        </div>
+    </footer>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script>
+        // Menú hamburguesa
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+
+        hamburger.addEventListener('click', function () {
+            navMenu.classList.toggle('active');
+        });
+
+        // Cerrar menú al hacer clic en enlaces
+        const navLinks = document.querySelectorAll('.nav-menu a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', function () {
+                if (window.innerWidth <= 768) {
+                    navMenu.classList.remove('active');
+                }
+            });
+        });
+
+        // Scroll suave (solo para enlaces internos de esta página)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 70,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

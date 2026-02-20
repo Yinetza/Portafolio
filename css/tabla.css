@@ -1,0 +1,302 @@
+/* ===== ESTILOS SUAVES - MISMO ESTILO DE ORIANA ===== */
+
+:root {
+    --principal: #b76e79;
+    /* Rosa palo */
+    --secundario: #e8c1c5;
+    /* Rosa suave */
+    --claro: #fff9f9;
+    /* Rosa casi blanco */
+    --oscuro: #5d4954;
+    /* Marrón grisáceo */
+    --detalle: #d4a5a5;
+    /* Rosa empolvado */
+    --texto: #4a3b3f;
+    /* Marrón oscuro para texto */
+    --fondo: #fef7f7;
+    /* Fondo general rosado clarísimo */
+    --blanco: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', 'Arial', 'Helvetica Neue', sans-serif;
+}
+
+body {
+    background-color: var(--fondo);
+    color: var(--texto);
+    line-height: 1.7;
+    font-size: 1.05rem;
+}
+
+/* ===== HEADER SUAVE ===== */
+header {
+    background-color: var(--blanco);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 15px rgba(183, 110, 121, 0.08);
+    border-bottom: 2px solid var(--secundario);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: var(--principal);
+    text-decoration: none;
+    letter-spacing: 1px;
+    font-family: 'Georgia', serif;
+}
+
+.logo span {
+    color: var(--detalle);
+    font-style: italic;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-menu a {
+    color: var(--oscuro);
+    text-decoration: none;
+    font-weight: 400;
+    transition: all 0.3s;
+    padding: 0.5rem 0;
+    border-bottom: 2px solid transparent;
+    font-size: 1rem;
+}
+
+.nav-menu a:hover {
+    border-bottom-color: var(--principal);
+    color: var(--principal);
+}
+
+.hamburger {
+    display: none;
+    font-size: 1.8rem;
+    color: var(--principal);
+    cursor: pointer;
+}
+
+/* ===== SECCIONES ===== */
+section {
+    padding: 4rem 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 3rem;
+    color: var(--oscuro);
+    font-size: 2rem;
+    font-weight: 400;
+    font-family: 'Georgia', serif;
+    position: relative;
+    letter-spacing: 2px;
+}
+
+.section-title::after {
+    content: '✦';
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 1.8rem;
+    color: var(--principal);
+}
+
+/* ===== TABLA DE SOPORTE (estilo suave) ===== */
+
+.table-responsive {
+    overflow-x: auto;
+    margin-top: 2rem;
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgba(183, 110, 121, 0.08);
+    background-color: var(--blanco);
+    border: 1px solid #ffe0e0;
+}
+
+.soporte-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--blanco);
+    min-width: 1000px;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.soporte-table th {
+    background-color: #fff2f2;
+    color: var(--oscuro);
+    font-weight: 500;
+    padding: 1.2rem 1rem;
+    text-align: left;
+    font-family: 'Georgia', serif;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid var(--secundario);
+    font-size: 1rem;
+}
+
+.soporte-table td {
+    padding: 1.2rem 1rem;
+    border-bottom: 1px solid #ffe6e6;
+    vertical-align: top;
+    color: #5d4b52;
+}
+
+.soporte-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.soporte-table tbody tr:hover {
+    background-color: #fff7f7;
+}
+
+/* Badge para el nivel */
+.nivel-badge {
+    display: inline-block;
+    background-color: var(--secundario);
+    color: var(--oscuro);
+    padding: 0.3rem 1rem;
+    border-radius: 30px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    border: 1px solid white;
+    box-shadow: 0 2px 5px rgba(183, 110, 121, 0.1);
+}
+
+/* Lista de incidencias */
+.lista-incidencias {
+    margin-left: 1.2rem;
+    color: #6a535b;
+}
+
+.lista-incidencias li {
+    margin-bottom: 0.4rem;
+    font-size: 0.98rem;
+}
+
+/* Herramientas */
+.herramienta {
+    display: inline-block;
+    background-color: #fff0f0;
+    padding: 0.3rem 0.8rem;
+    border-radius: 30px;
+    font-size: 0.85rem;
+    margin: 0.2rem 0.1rem;
+    color: #7b5a64;
+    border: 1px solid #ffd9d9;
+}
+
+/* Fila especial Nivel 5 */
+.nivel-5 {
+    background-color: #fff3f7;
+    border-left: 4px solid var(--principal);
+}
+
+.nivel-5:hover {
+    background-color: #ffeef2 !important;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #ffecec;
+    color: var(--oscuro);
+    padding: 2.5rem 0;
+    text-align: center;
+    margin-top: 3rem;
+    border-top: 2px solid white;
+}
+
+footer p {
+    opacity: 0.9;
+    font-size: 0.98rem;
+    letter-spacing: 1px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
+    .soporte-table {
+        min-width: 900px;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--blanco);
+        flex-direction: column;
+        padding: 1.5rem 0;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+        border-top: 1px solid var(--secundario);
+        text-align: center;
+        gap: 0;
+    }
+
+    .nav-menu li {
+        margin: 0.5rem 0;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .nav-menu a {
+        display: block;
+        padding: 0.5rem 0;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .table-responsive {
+        border-radius: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    section {
+        padding: 3rem 0;
+    }
+    
+    .soporte-table td, 
+    .soporte-table th {
+        padding: 1rem 0.8rem;
+        font-size: 0.95rem;
+    }
+    
+    .lista-incidencias {
+        margin-left: 0.8rem;
+    }
+    
+    .lista-incidencias li {
+        font-size: 0.9rem;
+    }
+}
